@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* simple page styles */
+body {
+  @apply bg-gray-100;
+}
